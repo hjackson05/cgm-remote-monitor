@@ -20,5 +20,5 @@ RUN npm install --cache /tmp/empty-cache && \
 USER node
 EXPOSE 1337
 
-CMD ["sh", "-c", "PORT=$PORT node lib/server/server.js"]
+CMD ["node", "lib/server/server.js"]
 
